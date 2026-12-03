@@ -1,6 +1,6 @@
 SwiftMart 
 
-SwiftMart is a front-end online shopping website created by Nandipha Tazvivinga for WEB512 PM08. It showcases gadgets, accessories and home essentials using HTML, CSS and JavaScript.
+SwiftMart is a front-end online shopping website created by shrekfan69. It showcases gadgets, accessories and home essentials using HTML, CSS and JavaScript.
 
 ## Live website
 
